@@ -1,0 +1,2 @@
+# Gmail-complaint-clasification-and-urgency-detection-using-API
+The system automates email management by connecting to the Gmail API to retrieve and analyze incoming messages. It uses a rule-based module to categorize complaints (like payment or delivery) and a priority scorer to rank them by urgency. These results are displayed on a web dashboard, helping support teams respond faster to critical issues
